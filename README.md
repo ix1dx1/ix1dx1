@@ -5,7 +5,7 @@
 
 </div align="center">
 
-  $${\color{687981}matt\ fictionkin}$$
+  $${\color{687981}spam\ follow\ -\ block\ if\ unwanted}$$
   
   $${\color{687981}follow\ main\ account\ ⤵︎}$$
 
