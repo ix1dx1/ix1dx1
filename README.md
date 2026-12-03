@@ -12,7 +12,7 @@
   <div align="center">
     
    [<img width="360" height="360" alt="Untitled183_20261017011530" src="https://github.com/user-attachments/assets/e1d1c548-1e31-4833-98cf-d150c6113bd7" />
-](https://github.com/moegect)
+](https://github.com/1prideduo)
 
 
   
